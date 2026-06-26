@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    border: 0;
+    padding: 0;
+}
+
+
+
+/* Meu paragráfo */
+header{
+
+    text-align: center;
+    margin: 0 auto;
+    background-image: url("../img/op.jpeg");
+    padding-bottom: 0%;
+    background-image: cover;
+
+
+}
+
+
+
+.info{
+
+    color:orange;
+    background-color:darkslategrey;
+    text-align: center;
+    padding: 2%;
+    border: solid 2px gold;
+    border-radius: 8px;
+}
+
+
+/* Minha seção de sabores */
+.sabores{
+
+    color:midnightblue;
+    background-color: white;
+    border: solid 2px black;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+    font-family: arial;
+    width: 60%;
+    box-shadow: 0px 4px 10px black;
+    font-size: 50px;
+}
+
+
+/* Meu rodapé */
+footer{
+
+    background-color: white;
+    text-align: center;
+    width: 40%;
+    margin: 0 auto;
+    padding: 1%;
+    font-size: 45px;
+
+
+}
+
+/* Meus títulos */
+h2{
+
+    color:ivory;
+    background-color: rgb(10, 102, 123);
+    text-align: center;
+    margin: 0 auto; 
+    border: solid 2px palegreen;
+    border-radius: 8px;
+    box-shadow: 0px 8px 10px black;
+    font-size: 90%;
+
+}
+
+h3{
+
+    font-size: 40px;
+    font-family: Tahoma;
+}
+
+h4{
+
+    font-size: 35px;
+
+}
+
+/* INFORMAÇÕES DE CONTATO */
+h5{
+
+    color: brown;
+    font-family: tahoma;
+    font-size: 36px;
+
+}
+
+
+/* Minha lista de produtos */
+ul{
+
+    display: inline-block;
+    text-align: center;
+    font-size: 27px;
+}
+
+/* Minha tabela */
+table{
+
+    color: green;
+    background-color: beige;
+    border: solid 2px black;
+    border-radius: 10px;
+    border-collapse: collapse;
+    box-shadow: 0px 14px 10px rgb(142, 136, 154);
+    width: 40%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 23px;
+    margin-bottom: 4%;
+
+}
+
+/* Colocando linhas entre os meus produtos */
+th, td{
+
+    border: solid 1px black;
+}
+
+a:hover{
+
+    color:green;
+    
+}
+
+/* Meu h3 e h4 */
+div{
+    color: white;
+    background-color: #47886b;
+    text-align: center;
+    border: solid 2px black;
+    font-family: tahoma;
+    font-size: 17px;
+    box-shadow: 0px 0px 10px black;
+    margin-top: 1%;
+    padding: 2%;
+    width:68%;
+    margin: 0 auto;
+    text-shadow: 2px 4px grey;
+    
+}
+
+#preços{
+
+    background-color: gray;
+    width: 76%;
+    border: solid 2px black;
+    border-radius: 3px;
+    box-shadow: 0px 8px 10px black;
+}
+
+
+#horarios:hover{
+
+    color: white;
+    font-size: 29px;
+
+}
+
+table:hover{
+
+    font-size: 50px;
+    width: 76%;
+}
+
+li:hover{
+
+    background-color: rgb(237, 189, 155);
+
+}
+
+.nome{
+
+    color: brown;
+}
+
+a{
+
+    color: blue;
+}
+
